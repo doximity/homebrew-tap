@@ -1,6 +1,6 @@
 cask "doximity" do
-  version "2.0.4"
-  sha256 "b48e41a0cec01cef2ade64b80a3e9d07e96c0dd4ad2ac14c9390599ae99dea02"
+  version "2.0.14"
+  sha256 "541de24832e0d5783d5ed20142e9b64e782e45b52931ad126d6c6bd3e18c085d"
 
   url "https://updates.doximity.com/desktop/stable/mac-arm64/Doximity-#{version}-universal.dmg"
   name "Doximity Desktop"
